@@ -1,0 +1,1184 @@
+[
+  {
+    "relative": "TheForest_Data/resources.assets",
+    "original": "cb6492a5945495b2de8d154a37f631f85c72273cd08d6b5465771e8e4979c381",
+    "patched": "66b537ba9c5820ec40471dbd96eb2420e06a778535690af31a000de9aa222ecb",
+    "meshes": [
+      {
+        "name": "char_female_creepy_GEO_LOD2",
+        "count": 1
+      },
+      {
+        "name": "char_male_creepy_geo_LOD2",
+        "count": 1
+      },
+      {
+        "name": "fat_creepy_RIG_REF_fat_creepy_mesh_LOD3",
+        "count": 1
+      },
+      {
+        "name": "baby_fractured",
+        "count": 2
+      },
+      {
+        "name": "female_fractured",
+        "count": 2
+      },
+      {
+        "name": "char_female_mutant_mesh",
+        "count": 1
+      },
+      {
+        "name": "fat_creepy_RIG_REF:fat_creepy_mesh",
+        "count": 1
+      },
+      {
+        "name": "char_female_mutant_mesh",
+        "count": 1
+      },
+      {
+        "name": "char_male_creepy_geo",
+        "count": 1
+      },
+      {
+        "name": "char_female_creepy_GEO",
+        "count": 1
+      },
+      {
+        "name": "char_Vag_Body",
+        "count": 2
+      },
+      {
+        "name": "fat_creepy_RIG_REF:Fat_Creepy_Body",
+        "count": 2
+      },
+      {
+        "name": "char_Baby_Creepy_Body",
+        "count": 2
+      },
+      {
+        "name": "char_female_mutant_mesh_low",
+        "count": 1
+      },
+      {
+        "name": "char_female_mutant_mesh_skinny_low",
+        "count": 1
+      },
+      {
+        "name": "char_Armsy_Body1",
+        "count": 2
+      },
+      {
+        "name": "char_Female_Mutant_hair",
+        "count": 1
+      },
+      {
+        "name": "char_Female_Mutant_hair",
+        "count": 1
+      },
+      {
+        "name": "char1_char1_Womb_low",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/sharedassets1.assets",
+    "original": "e262f6e47d5e876faa78ca975aa8712795577272340601f046d54ebd03c8105a",
+    "patched": "ce34358e3a7a58bcb46aa7cd24cf3694f721be162b06714b06f6fcf8fade5d15",
+    "meshes": [
+      {
+        "name": "Hanging_Body_Cut",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/sharedassets10.assets",
+    "original": "504a322f99b5861f592b2ddff79ba952e89c6ce578e9c84bf66b9fe41ebf2a8d",
+    "patched": "d7424504ed030b3f3a9c46ec8b52fdd054a2e4cb1d6dde94af8b3cfee6c94034",
+    "meshes": [
+      {
+        "name": "half_body_High",
+        "count": 1
+      },
+      {
+        "name": "tourist_man_Torsoless_High",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/sharedassets18.assets",
+    "original": "fddea58b274d79642a1a1ecdd29b0ada5b8ed9f740006d40153e2addeccf9118",
+    "patched": "882c83e6207b01db83cee88555f92a727d35b307989522ee8fed1cb9d0212dec",
+    "meshes": [
+      {
+        "name": "babyRagdoll16_unity_1:GameObject",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/sharedassets19.assets",
+    "original": "83a75a8afa88c760fefad0523dcf630169245cafdc7a33e8d91f6960e6b621ea",
+    "patched": "b865fe62768a92cbee78037a464dab9c191f26877e285296aecdbe0e4d4a2f8c",
+    "meshes": [
+      {
+        "name": "TouristWoman_AltPose",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw29_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX3:Group23641_swsw25_group1",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/sharedassets7.assets",
+    "original": "1a8f48896ebbe8fdeb12f8d95f1aa216471c6e04e50222a88472cc8424246fc3",
+    "patched": "4992a977a50ef390875ab3600bb58302d787321b9e0c522b01ce2c7e57f6318f",
+    "meshes": [
+      {
+        "name": "end3_4",
+        "count": 1
+      },
+      {
+        "name": "imp_Game4_imp_New4_imp_Object4_endGame_female",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw30",
+        "count": 1
+      },
+      {
+        "name": "imp_Game_imp_New_imp_Object_endGame_female_skinny",
+        "count": 1
+      },
+      {
+        "name": "imp_Game7_imp_New7_imp_Object7_endGame_baby2",
+        "count": 1
+      },
+      {
+        "name": "end3_5",
+        "count": 1
+      },
+      {
+        "name": "imp_Game10_imp_New10_imp_Object10_endGame_baby5",
+        "count": 1
+      },
+      {
+        "name": "RoomMutant",
+        "count": 1
+      },
+      {
+        "name": "end2_02_polySurface18",
+        "count": 1
+      },
+      {
+        "name": "endGame_armsy1",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw23_group",
+        "count": 1
+      },
+      {
+        "name": "pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/AssetBundles/endbodies",
+    "key": "endbodies",
+    "original": "062a544c2ea716d9fe96d616a0384d1c100d955f0c157e1ddaafa3cf44026ce8",
+    "patched": "b59b60b1aaaf4433d8dbbb30c8046796638b0afb734a5d62c9ad184a785c4f93",
+    "meshes": [
+      {
+        "name": "XXX3:Group23641_swsw25_group1",
+        "count": 1
+      },
+      {
+        "name": "polySurface13",
+        "count": 1
+      },
+      {
+        "name": "swsw25_group1",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX12:Group25219_polySurface19",
+        "count": 1
+      },
+      {
+        "name": "end3_5",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw29_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "polySurface18",
+        "count": 1
+      },
+      {
+        "name": "end3_4",
+        "count": 1
+      },
+      {
+        "name": "polySurface19",
+        "count": 1
+      },
+      {
+        "name": "pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "end2_02_polySurface18",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw30",
+        "count": 1
+      },
+      {
+        "name": "pasted__swsw29_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw23_group",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/AssetBundles/lawyers",
+    "key": "lawyers",
+    "original": "8c5fb95dcaeb8e9657c825cbe5a13ec5e2f8a690b67451bf90de05a6195b1b44",
+    "patched": "259d4a29a3348cac7cb0140df708252402bce266c278c8ff066cd51c11c3aa46",
+    "meshes": [
+      {
+        "name": "XXXe_XXXe_polySurface1_XXXe_XXXe_qaqqaq13_XXXe_polySurface1",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/AssetBundles/caveexplorers",
+    "key": "caveexplorers",
+    "original": "eaea208b80368f9247de8da39b06bf1bb8c9f1e2e56f51e1bb627e42f00edb22",
+    "patched": "f5c18cdea4ac7160291e67aace63c7d31980e7f20a338ae4c41c3847236e28ea",
+    "meshes": [
+      {
+        "name": "XXX:Group29700_Grek_20140927_1504_polySurface21",
+        "count": 1
+      },
+      {
+        "name": "polySurface21",
+        "count": 1
+      },
+      {
+        "name": "Grek_20140927_1504_polySurface21",
+        "count": 1
+      },
+      {
+        "name": "pasted__Grek_20141010_2208_Grek_20141010_1639_Grek_20141009_1446_cave01_polySurface26",
+        "count": 1
+      },
+      {
+        "name": "XXX1:Group20888_pasted__Grek_20141010_2208_Grek_20141010_1639_Grek_20141009_1446_cave01_polySurface26",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/AssetBundles/hangingbodies",
+    "key": "hangingbodies",
+    "original": "0b43eb66eb1f1f0e7444f00aaff6969b6dc57fe9163072756a7540c14232f66f",
+    "patched": "bca852c2875433b37f7b79ea7ac15574e1ac9a179195bd61c87f0e5fb51d8094",
+    "meshes": [
+      {
+        "name": "Hanging_Body_Cut",
+        "count": 1
+      },
+      {
+        "name": "half_body_High",
+        "count": 1
+      },
+      {
+        "name": "Mesh",
+        "count": 1
+      },
+      {
+        "name": "TouristWoman_AltPose",
+        "count": 1
+      },
+      {
+        "name": "HangingChunk",
+        "count": 2
+      },
+      {
+        "name": "tourist_man_Torsoless_High",
+        "count": 1
+      },
+      {
+        "name": "TourismWoman_Torsoless",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/AssetBundles/cannibalvillage",
+    "key": "cannibalvillage",
+    "original": "68e8e5c7959125ba61c4d10e7c6b20f3ffc13e6ed817920b136fb3376a8f5add",
+    "patched": "7c017beabf742550b096a130c73df4b266cec6aea6b4dcfcb6b225b6ea5502a1",
+    "meshes": [
+      {
+        "name": "polySurface8",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/AssetBundles/japanese",
+    "key": "japanese",
+    "original": "cc58abee5b8bc0f4aa69a1d7ef61b2441311ad7571a6e08ca5cf7557e4859805",
+    "patched": "75f836e262bf889a8bda908f000cc01be0cee34471696f0e9dcef38bac7c9e48",
+    "meshes": [
+      {
+        "name": "sss2",
+        "count": 1
+      },
+      {
+        "name": "polySurface9",
+        "count": 1
+      },
+      {
+        "name": "XXX1:Group63950_sss2",
+        "count": 1
+      },
+      {
+        "name": "polySurface63",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest_Data/AssetBundles/props/frozenman",
+    "key": "props/frozenman",
+    "original": "0a80999fe5cc0598d893d9d3f95a6a84a33f8a9401ce8d9bdcf71b1ccb66adfe",
+    "patched": "94b57bec596d12db6b355c4eadbc1f610aac4d64208993040b613f73f60202ee",
+    "meshes": [
+      {
+        "name": "imp_Group16973_imp_group_imp_pasted__polySurface14_polySurface1",
+        "count": 1
+      },
+      {
+        "name": "imp_group_imp_pasted__polySurface14_polySurface1",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/resources.assets",
+    "original": "d9d9747e60a6926951c502386768359c9c28524edac3272f235d62bf92ba2c15",
+    "patched": "86a403111d6cd06a563657b84f330a5fcc935c09b7a845d72b96841b99901f58",
+    "meshes": [
+      {
+        "name": "char_female_creepy_GEO_LOD2",
+        "count": 1
+      },
+      {
+        "name": "char_male_creepy_geo_LOD2",
+        "count": 1
+      },
+      {
+        "name": "fat_creepy_RIG_REF_fat_creepy_mesh_LOD3",
+        "count": 1
+      },
+      {
+        "name": "baby_fractured",
+        "count": 2
+      },
+      {
+        "name": "female_fractured",
+        "count": 2
+      },
+      {
+        "name": "char_female_mutant_mesh",
+        "count": 1
+      },
+      {
+        "name": "fat_creepy_RIG_REF:fat_creepy_mesh",
+        "count": 1
+      },
+      {
+        "name": "char_female_mutant_mesh",
+        "count": 1
+      },
+      {
+        "name": "char_male_creepy_geo",
+        "count": 1
+      },
+      {
+        "name": "char_female_creepy_GEO",
+        "count": 1
+      },
+      {
+        "name": "char_Vag_Body",
+        "count": 2
+      },
+      {
+        "name": "fat_creepy_RIG_REF:Fat_Creepy_Body",
+        "count": 2
+      },
+      {
+        "name": "char_Baby_Creepy_Body",
+        "count": 2
+      },
+      {
+        "name": "char_female_mutant_mesh_low",
+        "count": 1
+      },
+      {
+        "name": "char_female_mutant_mesh_skinny_low",
+        "count": 1
+      },
+      {
+        "name": "char_Armsy_Body1",
+        "count": 2
+      },
+      {
+        "name": "char_Female_Mutant_hair",
+        "count": 1
+      },
+      {
+        "name": "char_Female_Mutant_hair",
+        "count": 1
+      },
+      {
+        "name": "char1_char1_Womb_low",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/sharedassets1.assets",
+    "original": "1183a51516d86bba28d6d42695e46378c1b0ad41d855027e1ce1a689565e302b",
+    "patched": "aacd78c34d1a3c9204db64966764abc46c91eeba0c7f394c08309f4dc836be8b",
+    "meshes": [
+      {
+        "name": "Hanging_Body_Cut",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/sharedassets10.assets",
+    "original": "ea2536c84ca79fad86984f5677baf3aba12186afde172ebca89c9f5645cd619b",
+    "patched": "e555dae11117912289cd7191efe770f82306bfdbc1fa7d7b21fd3f651ac0c480",
+    "meshes": [
+      {
+        "name": "half_body_High",
+        "count": 1
+      },
+      {
+        "name": "tourist_man_Torsoless_High",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/sharedassets18.assets",
+    "original": "8e3a49442885eb806617666a416526c71c940884abdae794196dc57320777d70",
+    "patched": "a325b35f4440efaae7ae74b3393bfcda14e76dc01bcdbc68fb8af9a9a15759cb",
+    "meshes": [
+      {
+        "name": "babyRagdoll16_unity_1:GameObject",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/sharedassets19.assets",
+    "original": "9489fee72a7267e29d5231c92aba2b2df66fe1e5f647397f829892a8d7a09f8b",
+    "patched": "740e5767e57c4e6b94e83648c2c1d80c10b9c6d4085f59fe81f7857904bb8356",
+    "meshes": [
+      {
+        "name": "TouristWoman_AltPose",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw29_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX3:Group23641_swsw25_group1",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/sharedassets7.assets",
+    "original": "f925a601cda0d224e5798c2f65f77e082227ed91292e00eb5a1ca09022af3fe0",
+    "patched": "e50b23353356fae5a09997ecb8da0ea1c2c85cdbd10d57e70936d0d84401524c",
+    "meshes": [
+      {
+        "name": "end3_4",
+        "count": 1
+      },
+      {
+        "name": "imp_Game4_imp_New4_imp_Object4_endGame_female",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw30",
+        "count": 1
+      },
+      {
+        "name": "imp_Game_imp_New_imp_Object_endGame_female_skinny",
+        "count": 1
+      },
+      {
+        "name": "imp_Game7_imp_New7_imp_Object7_endGame_baby2",
+        "count": 1
+      },
+      {
+        "name": "end3_5",
+        "count": 1
+      },
+      {
+        "name": "imp_Game10_imp_New10_imp_Object10_endGame_baby5",
+        "count": 1
+      },
+      {
+        "name": "RoomMutant",
+        "count": 1
+      },
+      {
+        "name": "end2_02_polySurface18",
+        "count": 1
+      },
+      {
+        "name": "endGame_armsy1",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw23_group",
+        "count": 1
+      },
+      {
+        "name": "pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/AssetBundles/endbodies",
+    "key": "endbodies",
+    "original": "062a544c2ea716d9fe96d616a0384d1c100d955f0c157e1ddaafa3cf44026ce8",
+    "patched": "b59b60b1aaaf4433d8dbbb30c8046796638b0afb734a5d62c9ad184a785c4f93",
+    "meshes": [
+      {
+        "name": "XXX3:Group23641_swsw25_group1",
+        "count": 1
+      },
+      {
+        "name": "polySurface13",
+        "count": 1
+      },
+      {
+        "name": "swsw25_group1",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX12:Group25219_polySurface19",
+        "count": 1
+      },
+      {
+        "name": "end3_5",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw29_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "polySurface18",
+        "count": 1
+      },
+      {
+        "name": "end3_4",
+        "count": 1
+      },
+      {
+        "name": "polySurface19",
+        "count": 1
+      },
+      {
+        "name": "pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "end2_02_polySurface18",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw30",
+        "count": 1
+      },
+      {
+        "name": "pasted__swsw29_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw23_group",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/AssetBundles/lawyers",
+    "key": "lawyers",
+    "original": "8c5fb95dcaeb8e9657c825cbe5a13ec5e2f8a690b67451bf90de05a6195b1b44",
+    "patched": "259d4a29a3348cac7cb0140df708252402bce266c278c8ff066cd51c11c3aa46",
+    "meshes": [
+      {
+        "name": "XXXe_XXXe_polySurface1_XXXe_XXXe_qaqqaq13_XXXe_polySurface1",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/AssetBundles/caveexplorers",
+    "key": "caveexplorers",
+    "original": "eaea208b80368f9247de8da39b06bf1bb8c9f1e2e56f51e1bb627e42f00edb22",
+    "patched": "f5c18cdea4ac7160291e67aace63c7d31980e7f20a338ae4c41c3847236e28ea",
+    "meshes": [
+      {
+        "name": "XXX:Group29700_Grek_20140927_1504_polySurface21",
+        "count": 1
+      },
+      {
+        "name": "polySurface21",
+        "count": 1
+      },
+      {
+        "name": "Grek_20140927_1504_polySurface21",
+        "count": 1
+      },
+      {
+        "name": "pasted__Grek_20141010_2208_Grek_20141010_1639_Grek_20141009_1446_cave01_polySurface26",
+        "count": 1
+      },
+      {
+        "name": "XXX1:Group20888_pasted__Grek_20141010_2208_Grek_20141010_1639_Grek_20141009_1446_cave01_polySurface26",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/AssetBundles/hangingbodies",
+    "key": "hangingbodies",
+    "original": "0b43eb66eb1f1f0e7444f00aaff6969b6dc57fe9163072756a7540c14232f66f",
+    "patched": "bca852c2875433b37f7b79ea7ac15574e1ac9a179195bd61c87f0e5fb51d8094",
+    "meshes": [
+      {
+        "name": "Hanging_Body_Cut",
+        "count": 1
+      },
+      {
+        "name": "half_body_High",
+        "count": 1
+      },
+      {
+        "name": "Mesh",
+        "count": 1
+      },
+      {
+        "name": "TouristWoman_AltPose",
+        "count": 1
+      },
+      {
+        "name": "HangingChunk",
+        "count": 2
+      },
+      {
+        "name": "tourist_man_Torsoless_High",
+        "count": 1
+      },
+      {
+        "name": "TourismWoman_Torsoless",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/AssetBundles/cannibalvillage",
+    "key": "cannibalvillage",
+    "original": "68e8e5c7959125ba61c4d10e7c6b20f3ffc13e6ed817920b136fb3376a8f5add",
+    "patched": "7c017beabf742550b096a130c73df4b266cec6aea6b4dcfcb6b225b6ea5502a1",
+    "meshes": [
+      {
+        "name": "polySurface8",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/AssetBundles/japanese",
+    "key": "japanese",
+    "original": "cc58abee5b8bc0f4aa69a1d7ef61b2441311ad7571a6e08ca5cf7557e4859805",
+    "patched": "75f836e262bf889a8bda908f000cc01be0cee34471696f0e9dcef38bac7c9e48",
+    "meshes": [
+      {
+        "name": "sss2",
+        "count": 1
+      },
+      {
+        "name": "polySurface9",
+        "count": 1
+      },
+      {
+        "name": "XXX1:Group63950_sss2",
+        "count": 1
+      },
+      {
+        "name": "polySurface63",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForest32_Data/AssetBundles/props/frozenman",
+    "key": "props/frozenman",
+    "original": "0a80999fe5cc0598d893d9d3f95a6a84a33f8a9401ce8d9bdcf71b1ccb66adfe",
+    "patched": "94b57bec596d12db6b355c4eadbc1f610aac4d64208993040b613f73f60202ee",
+    "meshes": [
+      {
+        "name": "imp_Group16973_imp_group_imp_pasted__polySurface14_polySurface1",
+        "count": 1
+      },
+      {
+        "name": "imp_group_imp_pasted__polySurface14_polySurface1",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/resources.assets",
+    "original": "bf3c8ee6617b0bc92e1332180bb82388c5764c2e096ab6de2074fd0fdfc375f9",
+    "patched": "f0024117f06f7906414397aef2c8ba52e0e35b94e0ad92e764b5b5672ad99699",
+    "meshes": [
+      {
+        "name": "char_female_creepy_GEO_LOD2",
+        "count": 1
+      },
+      {
+        "name": "char_male_creepy_geo_LOD2",
+        "count": 1
+      },
+      {
+        "name": "fat_creepy_RIG_REF_fat_creepy_mesh_LOD3",
+        "count": 1
+      },
+      {
+        "name": "baby_fractured",
+        "count": 2
+      },
+      {
+        "name": "female_fractured",
+        "count": 2
+      },
+      {
+        "name": "char_female_mutant_mesh",
+        "count": 1
+      },
+      {
+        "name": "fat_creepy_RIG_REF:fat_creepy_mesh",
+        "count": 1
+      },
+      {
+        "name": "char_female_mutant_mesh",
+        "count": 1
+      },
+      {
+        "name": "char_male_creepy_geo",
+        "count": 1
+      },
+      {
+        "name": "char_female_creepy_GEO",
+        "count": 1
+      },
+      {
+        "name": "char_Vag_Body",
+        "count": 2
+      },
+      {
+        "name": "fat_creepy_RIG_REF:Fat_Creepy_Body",
+        "count": 2
+      },
+      {
+        "name": "char_Baby_Creepy_Body",
+        "count": 2
+      },
+      {
+        "name": "char_female_mutant_mesh_low",
+        "count": 1
+      },
+      {
+        "name": "char_female_mutant_mesh_skinny_low",
+        "count": 1
+      },
+      {
+        "name": "char_Armsy_Body1",
+        "count": 2
+      },
+      {
+        "name": "char_Female_Mutant_hair",
+        "count": 1
+      },
+      {
+        "name": "char_Female_Mutant_hair",
+        "count": 1
+      },
+      {
+        "name": "char1_char1_Womb_low",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/sharedassets1.assets",
+    "original": "57eb26954240da489c483c560357cebe483aa0efac62551943c705b59c94bdaf",
+    "patched": "8a3de9f51cfd18c07a37446a9a0a465095c0ca15b1ab5c5381f167b406acf7d0",
+    "meshes": [
+      {
+        "name": "Hanging_Body_Cut",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/sharedassets10.assets",
+    "original": "4367842ea0015432452ce0beaed9b56ab8e35a42469afaf00cd159e214f4306b",
+    "patched": "7a6141ddb5d19d14ece730475f9284cdcc570e222bbfc168ab9095621301b7c1",
+    "meshes": [
+      {
+        "name": "half_body_High",
+        "count": 1
+      },
+      {
+        "name": "tourist_man_Torsoless_High",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/sharedassets18.assets",
+    "original": "7d2db1279a35255bad40a30041aabb93c0fb4c69becccf5b48e811400fd5196d",
+    "patched": "b25feed85fa467411f4b373d12061a94c154ee9baf625b473aa002ea2fadef8f",
+    "meshes": [
+      {
+        "name": "babyRagdoll16_unity_1:GameObject",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/sharedassets19.assets",
+    "original": "63e791802f7fef721a764b65ad472dc77caead686bbbdd1383e639dd8db003e6",
+    "patched": "843850559177bd8447b21ed67cc14adaf4de4c22a1b9f258ba3f07d57704d556",
+    "meshes": [
+      {
+        "name": "TouristWoman_AltPose",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw29_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX3:Group23641_swsw25_group1",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/sharedassets7.assets",
+    "original": "7af333a296fd775d1cd2aa9aed9f77316947522df39a143b28ef4ba3b0f3dbbc",
+    "patched": "a5182e6104b79411a540b79a0f8d2b84a9b93785b8bb019edd45760875023660",
+    "meshes": [
+      {
+        "name": "end3_4",
+        "count": 1
+      },
+      {
+        "name": "imp_Game4_imp_New4_imp_Object4_endGame_female",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw30",
+        "count": 1
+      },
+      {
+        "name": "imp_Game_imp_New_imp_Object_endGame_female_skinny",
+        "count": 1
+      },
+      {
+        "name": "imp_Game7_imp_New7_imp_Object7_endGame_baby2",
+        "count": 1
+      },
+      {
+        "name": "end3_5",
+        "count": 1
+      },
+      {
+        "name": "imp_Game10_imp_New10_imp_Object10_endGame_baby5",
+        "count": 1
+      },
+      {
+        "name": "RoomMutant",
+        "count": 1
+      },
+      {
+        "name": "end2_02_polySurface18",
+        "count": 1
+      },
+      {
+        "name": "endGame_armsy1",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw23_group",
+        "count": 1
+      },
+      {
+        "name": "pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/AssetBundles/endbodies",
+    "key": "endbodies",
+    "original": "c19400e604789bd6f16423420445aaab0ab31da301978116d90644851ae99168",
+    "patched": "4a640b9108cd5a170999f4cb05373a28c21b84b07dd801edd1cc58337d20bef6",
+    "meshes": [
+      {
+        "name": "XXX3:Group23641_swsw25_group1",
+        "count": 1
+      },
+      {
+        "name": "polySurface13",
+        "count": 1
+      },
+      {
+        "name": "swsw25_group1",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX12:Group25219_polySurface19",
+        "count": 1
+      },
+      {
+        "name": "end3_5",
+        "count": 1
+      },
+      {
+        "name": "XXX13:Group23641_pasted__swsw29_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "polySurface18",
+        "count": 1
+      },
+      {
+        "name": "end3_4",
+        "count": 1
+      },
+      {
+        "name": "polySurface19",
+        "count": 1
+      },
+      {
+        "name": "pasted__swsw25_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "end2_02_polySurface18",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw30",
+        "count": 1
+      },
+      {
+        "name": "pasted__swsw29_pasted__group1_group2",
+        "count": 1
+      },
+      {
+        "name": "XXX2:Group4079_pasted__swsw23_group",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/AssetBundles/lawyers",
+    "key": "lawyers",
+    "original": "042ed9db38f18db479b20e24ad55b94920c84d268e2d6bc2556d4b732227325d",
+    "patched": "031a3ccd377ed40ce1524a799596ba3c2df091a8840947d3fe8b8e8edb72a814",
+    "meshes": [
+      {
+        "name": "XXXe_XXXe_polySurface1_XXXe_XXXe_qaqqaq13_XXXe_polySurface1",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/AssetBundles/caveexplorers",
+    "key": "caveexplorers",
+    "original": "5b3d078f455e979f04b490c1a4c92c55b2797cfdbd31bc84b0f1fb114eb50f53",
+    "patched": "0a7b9a233660fdf3b982350f18705efcf657918fb4d4db376f4861d9a29651fb",
+    "meshes": [
+      {
+        "name": "XXX:Group29700_Grek_20140927_1504_polySurface21",
+        "count": 1
+      },
+      {
+        "name": "polySurface21",
+        "count": 1
+      },
+      {
+        "name": "Grek_20140927_1504_polySurface21",
+        "count": 1
+      },
+      {
+        "name": "pasted__Grek_20141010_2208_Grek_20141010_1639_Grek_20141009_1446_cave01_polySurface26",
+        "count": 1
+      },
+      {
+        "name": "XXX1:Group20888_pasted__Grek_20141010_2208_Grek_20141010_1639_Grek_20141009_1446_cave01_polySurface26",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/AssetBundles/hangingbodies",
+    "key": "hangingbodies",
+    "original": "6566830142f65c69e9528163472cc19fbe0916223b5e37e05a36ee69591e3b68",
+    "patched": "5336b00be62766e2c88fd8c19ae272d0bfd43ee76aabcaa5d935b6ce166c5f33",
+    "meshes": [
+      {
+        "name": "Hanging_Body_Cut",
+        "count": 1
+      },
+      {
+        "name": "half_body_High",
+        "count": 1
+      },
+      {
+        "name": "Mesh",
+        "count": 1
+      },
+      {
+        "name": "TouristWoman_AltPose",
+        "count": 1
+      },
+      {
+        "name": "HangingChunk",
+        "count": 2
+      },
+      {
+        "name": "tourist_man_Torsoless_High",
+        "count": 1
+      },
+      {
+        "name": "TourismWoman_Torsoless",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/AssetBundles/cannibalvillage",
+    "key": "cannibalvillage",
+    "original": "0ac9dd89b877f9725d1c4971866cc89e5bdc0c49694a2fc47dc88230886d8d27",
+    "patched": "b3305a384088d68d646660da0e5e0855d019a734475fa7677940e56b20e35c03",
+    "meshes": [
+      {
+        "name": "polySurface8",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/AssetBundles/japanese",
+    "key": "japanese",
+    "original": "e41ca3a1c736c074a27e03b0fe962bab10571b9a1ab9efa0c6530f40e946ec0e",
+    "patched": "a66b8257e4cda3ce286e3d74b97fa36715f97ba9a4eb36ca0e92381ed4d364a0",
+    "meshes": [
+      {
+        "name": "sss2",
+        "count": 1
+      },
+      {
+        "name": "polySurface9",
+        "count": 1
+      },
+      {
+        "name": "XXX1:Group63950_sss2",
+        "count": 1
+      },
+      {
+        "name": "polySurface63",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "relative": "TheForestVR_Data/AssetBundles/props/frozenman",
+    "key": "props/frozenman",
+    "original": "1b2c281d557e83493559e7d3da3e66e3824d38983e51a2df3189ed94bd767e9f",
+    "patched": "cbafe16b0da45123fe307d465cf1f8fa69c4ba1d51b2c9fb0546fa7421f05bc1",
+    "meshes": [
+      {
+        "name": "imp_Group16973_imp_group_imp_pasted__polySurface14_polySurface1",
+        "count": 1
+      },
+      {
+        "name": "imp_group_imp_pasted__polySurface14_polySurface1",
+        "count": 1
+      }
+    ]
+  }
+]
